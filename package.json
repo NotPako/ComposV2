@@ -1,0 +1,27 @@
+{
+  "name": "compos-v2",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Compos refactor: React + TS + ANTD + Apollo Client / Apollo Server + Express + Mongoose",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:web": "npm run dev --workspace apps/web",
+    "dev:api": "npm run dev --workspace apps/api",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "codegen": "npm run codegen --workspace apps/web",
+    "migrate:json": "npm run migrate:json --workspace apps/api"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  }
+}

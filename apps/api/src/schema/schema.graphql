@@ -1,0 +1,102 @@
+scalar DateTime
+
+enum Instrument {
+  SINGER
+  DRUMMER
+  GUITARRIST
+  BASSIST
+  PIANIST
+  OTHER
+}
+
+type Profile {
+  id: ID!
+  username: String!
+  email: String!
+  instrument: Instrument
+  avatar: String
+  createdAt: DateTime!
+}
+
+type Section {
+  name: String!
+  color: String!
+  length: Float!
+  description: String
+  easyscore: String
+}
+
+type BlackSection {
+  name: String!
+  color: String!
+  length: Float!
+  description: String
+  easyscore: String
+}
+
+type Compo {
+  id: ID!
+  title: String!
+  author: Profile!
+  date: DateTime!
+  instrument: Instrument
+  list: [Section!]!
+  blackList: [BlackSection!]!
+  public: Boolean!
+}
+
+type AuthPayload {
+  token: String!
+  profile: Profile!
+}
+
+input SectionInput {
+  name: String!
+  color: String!
+  length: Float!
+  description: String
+  easyscore: String
+}
+
+input BlackSectionInput {
+  name: String!
+  color: String!
+  length: Float!
+  description: String
+  easyscore: String
+}
+
+input CompoInput {
+  title: String!
+  instrument: Instrument
+  list: [SectionInput!]!
+  blackList: [BlackSectionInput!]!
+  public: Boolean
+}
+
+input RegisterInput {
+  username: String!
+  email: String!
+  password: String!
+  instrument: Instrument
+}
+
+type Query {
+  me: Profile
+  profile(username: String!): Profile
+  compo(id: ID!): Compo
+  compos(author: String): [Compo!]!
+  myCompos: [Compo!]!
+}
+
+type Mutation {
+  register(input: RegisterInput!): AuthPayload!
+  login(usernameOrEmail: String!, password: String!): AuthPayload!
+  updateProfile(email: String, password: String, avatar: String, instrument: Instrument): Profile!
+  deleteAccount: Boolean!
+
+  createCompo(input: CompoInput!): Compo!
+  updateCompo(id: ID!, input: CompoInput!): Compo!
+  deleteCompo(id: ID!): Boolean!
+  setCompoPublic(id: ID!, isPublic: Boolean!): Compo!
+}

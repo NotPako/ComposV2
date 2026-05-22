@@ -1,0 +1,91 @@
+{
+  "common": {
+    "appName": "Compos",
+    "logIn": "Log in",
+    "signUp": "Sign up",
+    "logOut": "Log out",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "loading": "Loading"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "spanish": "Spanish"
+  },
+  "nav": {
+    "myCompos": "My Compos",
+    "explore": "Explore",
+    "create": "Create",
+    "profile": "Profile",
+    "openMenu": "Open menu"
+  },
+  "home": {
+    "eyebrow": "For musicians, by musicians",
+    "titleA": "Compose.",
+    "titleB": "Collaborate.",
+    "titleC": "Share.",
+    "subtitle": "The modern way to write, arrange and publish your music. Built for songwriters, producers and bands.",
+    "ctaPrimary": "Get started for free",
+    "ctaSecondary": "Explore the community",
+    "goToMyCompos": "Go to my compos"
+  },
+  "login": {
+    "title": "Log in",
+    "usernameOrEmail": "Username or email",
+    "password": "Password",
+    "submit": "Log in",
+    "noAccount": "No account?",
+    "loginFailed": "Login failed"
+  },
+  "register": {
+    "title": "Sign up",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "instrument": "What do you play?",
+    "submit": "Register",
+    "haveAccount": "Already have an account?",
+    "registerFailed": "Registration failed"
+  },
+  "profile": {
+    "title": "Profile",
+    "email": "Email",
+    "newPassword": "New password",
+    "newPasswordPlaceholder": "Leave blank to keep current",
+    "confirmNewPassword": "Confirm new password",
+    "avatarUrl": "Avatar URL",
+    "instrument": "Instrument",
+    "save": "Save profile",
+    "saved": "Profile saved",
+    "deleteAccount": "Delete account",
+    "deleteConfirmTitle": "Delete account",
+    "deleteConfirmBody": "Are you sure you want to delete your account? This action cannot be undone."
+  },
+  "validation": {
+    "required": "This field is required",
+    "usernameRequired": "Username is required",
+    "usernameMinLength": "At least 3 characters",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email format",
+    "passwordRequired": "Password is required",
+    "passwordPattern": "At least 8 characters, letters and numbers only",
+    "passwordConfirmRequired": "Please confirm password",
+    "passwordsDontMatch": "Passwords do not match",
+    "instrumentRequired": "Select your instrument",
+    "usernameOrEmailRequired": "Username or email is required"
+  },
+  "instrument": {
+    "SINGER": "Singer",
+    "DRUMMER": "Drummer",
+    "GUITARRIST": "Guitarist",
+    "BASSIST": "Bassist",
+    "PIANIST": "Pianist",
+    "OTHER": "Other"
+  },
+  "placeholder": {
+    "nextPhase": "Coming in the next phase"
+  }
+}

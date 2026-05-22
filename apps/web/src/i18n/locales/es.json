@@ -1,0 +1,91 @@
+{
+  "common": {
+    "appName": "Compos",
+    "logIn": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "logOut": "Cerrar sesión",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "loading": "Cargando"
+  },
+  "language": {
+    "label": "Idioma",
+    "english": "Inglés",
+    "spanish": "Español"
+  },
+  "nav": {
+    "myCompos": "Mis compos",
+    "explore": "Explorar",
+    "create": "Crear",
+    "profile": "Perfil",
+    "openMenu": "Abrir menú"
+  },
+  "home": {
+    "eyebrow": "De músicos, para músicos",
+    "titleA": "Compón.",
+    "titleB": "Colabora.",
+    "titleC": "Comparte.",
+    "subtitle": "La forma moderna de escribir, arreglar y publicar tu música. Pensado para compositores, productores y bandas.",
+    "ctaPrimary": "Empieza gratis",
+    "ctaSecondary": "Explora la comunidad",
+    "goToMyCompos": "Ir a mis compos"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "usernameOrEmail": "Usuario o email",
+    "password": "Contraseña",
+    "submit": "Entrar",
+    "noAccount": "¿No tienes cuenta?",
+    "loginFailed": "Error al iniciar sesión"
+  },
+  "register": {
+    "title": "Registrarse",
+    "username": "Usuario",
+    "email": "Email",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "instrument": "¿Qué instrumento tocas?",
+    "submit": "Registrarse",
+    "haveAccount": "¿Ya tienes una cuenta?",
+    "registerFailed": "Error en el registro"
+  },
+  "profile": {
+    "title": "Perfil",
+    "email": "Email",
+    "newPassword": "Nueva contraseña",
+    "newPasswordPlaceholder": "Déjalo vacío para no cambiarla",
+    "confirmNewPassword": "Confirmar nueva contraseña",
+    "avatarUrl": "URL del avatar",
+    "instrument": "Instrumento",
+    "save": "Guardar perfil",
+    "saved": "Perfil guardado",
+    "deleteAccount": "Eliminar cuenta",
+    "deleteConfirmTitle": "Eliminar cuenta",
+    "deleteConfirmBody": "¿Seguro que quieres eliminar tu cuenta? Esta acción no se puede deshacer."
+  },
+  "validation": {
+    "required": "Este campo es obligatorio",
+    "usernameRequired": "El usuario es obligatorio",
+    "usernameMinLength": "Mínimo 3 caracteres",
+    "emailRequired": "El email es obligatorio",
+    "emailInvalid": "Formato de email inválido",
+    "passwordRequired": "La contraseña es obligatoria",
+    "passwordPattern": "Mínimo 8 caracteres, solo letras y números",
+    "passwordConfirmRequired": "Confirma la contraseña",
+    "passwordsDontMatch": "Las contraseñas no coinciden",
+    "instrumentRequired": "Selecciona un instrumento",
+    "usernameOrEmailRequired": "Usuario o email obligatorio"
+  },
+  "instrument": {
+    "SINGER": "Cantante",
+    "DRUMMER": "Batería",
+    "GUITARRIST": "Guitarrista",
+    "BASSIST": "Bajista",
+    "PIANIST": "Pianista",
+    "OTHER": "Otro"
+  },
+  "placeholder": {
+    "nextPhase": "Próximamente en la siguiente fase"
+  }
+}

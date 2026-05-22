@@ -1,0 +1,45 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-inline: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .header {
+    gap: var(--space-lg);
+    padding-inline: var(--space-lg);
+  }
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  color: var(--color-black);
+  flex-shrink: 0;
+}
+
+.brandMark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, #4d7bff 100%);
+  box-shadow: var(--shadow-blue);
+  flex-shrink: 0;
+}
+
+.menu {
+  flex: 1;
+  min-width: 0;
+}
